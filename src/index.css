@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f8fafc;
+  overflow-x: hidden;
+}
+button {
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+.btn-primary{
+    background:#2563eb;
+    color:white;
+    padding:12px 28px;
+    border:none;
+    border-radius:50px;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 6px 20px rgba(0,0,0,.2);
+}
+
+.btn-primary:hover{
+    transform:translateY(-5px);
+}

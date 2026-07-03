@@ -1,0 +1,81 @@
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 60px;
+}
+
+.hero-content{
+    width:50%;
+}
+
+.hero-content h1{
+    font-size:55px;
+    margin:15px 0;
+}
+
+.hero-content h2{
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:18px;
+    line-height:1.6;
+    margin-bottom:25px;
+}
+
+.buttons{
+    display:flex;
+    gap:20px;
+}
+
+button{
+    padding:12px 24px;
+    border:none;
+    cursor:pointer;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.hire-btn{
+    background:#2563eb;
+    color:white;
+}
+
+.resume-btn{
+    background:#e5e7eb;
+}
+
+
+.hero-image img {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+/* button{
+transition:.3s;
+}
+
+button:hover{
+transform:translateY(-3px);
+} */
+
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+@media(max-width:768px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+}
+.hero{
+    min-height:100vh;
+}
